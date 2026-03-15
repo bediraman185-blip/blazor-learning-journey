@@ -1,0 +1,10 @@
+﻿################################################################################
+# This .gitignore file was automatically created by Microsoft(R) Visual Studio.
+################################################################################
+
+/.vs/MyFirstBlazorApp/CopilotIndices/17.14.1593.33849
+/.vs/MyFirstBlazorApp/DesignTimeBuild
+/.vs/MyFirstBlazorApp/FileContentIndex
+/.vs/MyFirstBlazorApp/v17
+/bin/Debug/net8.0
+/obj

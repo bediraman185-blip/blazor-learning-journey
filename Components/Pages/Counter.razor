@@ -1,0 +1,29 @@
+﻿@page "/counter"
+@rendermode InteractiveServer
+
+<PageTitle>Counter</PageTitle>  
+
+<h1>🔢 My Counter My Counter</h1>
+<p1>Current Count:<strong>@currentcount</strong></p1>
+
+<button @onclick="Increment">➕ Add 1</button>
+<button @onclick="Decrement">➖ Minus 1</button>
+<button @onclick="Reset">🔄 Reset</button>
+
+@if(currentcount >= 10)
+{
+    <p style="color:green">🎉 Reached @currentcount </p>
+}
+else if(currentcount <0)
+{
+    <p style="color:red">⚠️ Negative Number </p>
+}
+
+@code {
+    private int currentcount = 0;
+    
+    private void Increment() => currentcount++;
+    private void Decrement() => currentcount--;
+    private void Reset() => currentcount=0;
+    
+}
